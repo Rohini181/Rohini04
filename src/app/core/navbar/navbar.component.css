@@ -1,0 +1,19 @@
+.navbar{
+background:#0b2a66;
+color:white;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+a{
+color:white;
+text-decoration:none;
+}

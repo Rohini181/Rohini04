@@ -1,0 +1,27 @@
+<section class="hero">
+
+<div class="left">
+
+<img [src]="imageUrl">
+
+</div>
+
+<div class="right">
+
+<h1>Hi, I'm {{name}}</h1>
+
+<h3>{{role}}</h3>
+
+<button
+*ngIf="showButton"
+(click)="contactMe()">
+Contact Me
+</button>
+
+</div>
+
+</section>
+
+<app-skills></app-skills>
+
+<app-projects></app-projects>

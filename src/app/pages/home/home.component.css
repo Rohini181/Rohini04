@@ -1,0 +1,22 @@
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:60px;
+padding:80px;
+background:linear-gradient(to right,#1e40af,#38bdf8);
+color:white;
+}
+
+img{
+width:220px;
+height:220px;
+border-radius:10px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:white;
+cursor:pointer;
+}

@@ -1,0 +1,16 @@
+.skills{
+padding:50px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.skill-card{
+padding:20px;
+background:white;
+box-shadow:0 0 10px #ccc;
+}
